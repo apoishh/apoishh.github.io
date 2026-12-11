@@ -9,7 +9,7 @@ const VIDEOS = {
     {
       "id": "YOE7K8Iv0UE",
       "title": "Japan Trip 2024",
-      "views": 295
+      "views": 297
     },
     {
       "id": "Ex6nVFE8A0s",
