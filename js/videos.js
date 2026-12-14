@@ -3,7 +3,7 @@ const VIDEOS = {
   "latest": {
     "id": "Rz5vf9F4cNg",
     "title": "2 Hours of Jamming, 0 Songs Played Correctly",
-    "views": 23
+    "views": 24
   },
   "popular": [
     {
