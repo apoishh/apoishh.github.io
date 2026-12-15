@@ -3,13 +3,13 @@ const VIDEOS = {
   "latest": {
     "id": "Rz5vf9F4cNg",
     "title": "2 Hours of Jamming, 0 Songs Played Correctly",
-    "views": 24
+    "views": 23
   },
   "popular": [
     {
       "id": "YOE7K8Iv0UE",
       "title": "Japan Trip 2024",
-      "views": 297
+      "views": 298
     },
     {
       "id": "Ex6nVFE8A0s",
