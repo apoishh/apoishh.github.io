@@ -19,7 +19,7 @@ const VIDEOS = {
     {
       "id": "FJvKL97aU6I",
       "title": "Campus Ampang | A Short Video",
-      "views": 119
+      "views": 120
     },
     {
       "id": "DbUN46bv2qY",
