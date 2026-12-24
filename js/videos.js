@@ -3,13 +3,13 @@ const VIDEOS = {
   "latest": {
     "id": "Rz5vf9F4cNg",
     "title": "2 Hours of Jamming, 0 Songs Played Correctly",
-    "views": 23
+    "views": 25
   },
   "popular": [
     {
       "id": "YOE7K8Iv0UE",
       "title": "Japan Trip 2024",
-      "views": 298
+      "views": 299
     },
     {
       "id": "Ex6nVFE8A0s",
@@ -19,12 +19,12 @@ const VIDEOS = {
     {
       "id": "FJvKL97aU6I",
       "title": "Campus Ampang | A Short Video",
-      "views": 120
+      "views": 122
     },
     {
       "id": "DbUN46bv2qY",
       "title": "eh Turkey Trip 2026",
-      "views": 82
+      "views": 84
     }
   ]
 };
